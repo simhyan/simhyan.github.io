@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.lab1150.yeongeo.trial",
+    "sha256_cert_fingerprints": ["B3:AD:60:4C:E5:A5:67:02:BA:CE:1C:96:BB:A6:73:38:C8:87:95:78:8A:9B:37:F5:7F:C5:D2:D6:64:6B:A0:42"]
+  }
+}]
